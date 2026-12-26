@@ -1,0 +1,31 @@
+{
+  "title": "Why a cheaper service charge can take more rent",
+  "description": "<p><strong>In 211 of 321 untied comparisons, the lower median charge per square foot went with a larger share of rent.</strong></p><p>Across 26 Dubai areas, annual service charges represented roughly 48 to 78 days of gross rent. Six areas reached at least one fifth of a year’s rent. At the low end, Sobha Hartland’s 13.2% equals about 48 days. At the high end, DAMAC Hills’ 21.3% equals about 78 days. The samples cover 15 and seven buildings respectively. On a hypothetical AED 100,000 rent those shares are AED 13,200 and AED 21,300.</p><p>Multiply the published service-charge share by 365 and divide by 100. The upstream share averages ratios for qualifying building and bedroom-size pairs, weighted by rental contract count. Use that field directly, since dividing two separately averaged yields can give a different result. Input shares are rounded to 0.1 percentage point, so quote whole days. Per-100,000 amounts apply each area share to the same hypothetical annual rent.</p><p>Only the recorded service charge is deducted. Vacancy, maintenance inside the unit, management and financing remain outside this comparison. Building coverage varies. Days express a cost ratio, independent of the payment calendar.</p><p>This edition includes 26 core rows, 4 supplementary tables, an interactive calculator, printable graphics and a reproducible notebook.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-service-charge-days/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-service-charge-days\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-service-charge-days\">Full research and method</a></p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source: Dubai Land Department · Taza matched rental yield aggregates. Code: MIT. Data: CC BY 4.0. See NOTICE.md for each source and reuse terms.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "service charges",
+    "rental yield",
+    "housing",
+    "open data",
+    "data journalism"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-service-charge-days",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-service-charge-days/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

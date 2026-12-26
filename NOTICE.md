@@ -8,6 +8,6 @@ The analysis, charts, illustrations and text by [Taza](https://taza.ae/) are ava
 
 Suggested credit
 
-> Taza (https://taza.ae), Dubai service charges in days of rent, v1.0.0. Source data: Dubai Land Department · Taza matched rental yield aggregates.
+> Taza (https://taza.ae), Why a cheaper service charge can take more rent, v1.1.0. Source data: Dubai Land Department · Taza matched rental yield aggregates.
 
-The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](README.md#method) and implemented in [build.py](build.py).
+The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](METHOD.md) and implemented in [build.py](build.py).

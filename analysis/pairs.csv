@@ -1,0 +1,326 @@
+fewer_days_or_tied,more_days_or_tied,days_apart,second_minus_first_charge_aed_sqft,comparison
+Sobha Hartland,Downtown Dubai,1.095,2.47,same
+Sobha Hartland,Dubai Hills Estate,4.015,4.06,same
+Sobha Hartland,Meydan One,4.38,2.85,same
+Sobha Hartland,Dubai Creek Harbour,5.11,2.59,same
+Sobha Hartland,Al Furjan,6.57,-2.87,opposite
+Sobha Hartland,Arjan,7.665,-0.97,opposite
+Sobha Hartland,Dubai Marina,9.125,-0.7,opposite
+Sobha Hartland,Dubai Studio City,10.585,1.12,same
+Sobha Hartland,Jumeirah Lakes Towers,11.315,-0.56,opposite
+Sobha Hartland,Business Bay,13.87,2.47,same
+Sobha Hartland,Dubai Healthcare City 2,14.6,0.71,same
+Sobha Hartland,Jumeirah Village Circle,15.33,-0.26,opposite
+Sobha Hartland,Town Square,15.33,-0.99,opposite
+Sobha Hartland,Dubai Silicon Oasis,16.425,-3.19,opposite
+Sobha Hartland,Jumeirah Village Triangle,16.425,1.57,same
+Sobha Hartland,Majan,18.25,-1.97,opposite
+Sobha Hartland,International City 3,21.17,-3.28,opposite
+Sobha Hartland,Dubai Sports City,22.265,-1.32,opposite
+Sobha Hartland,Liwan,22.63,-4.04,opposite
+Sobha Hartland,Dubailand Residence Complex,24.82,-3.09,opposite
+Sobha Hartland,Production City,25.185,-0.78,opposite
+Sobha Hartland,Palm Jumeirah,28.105,5.86,same
+Sobha Hartland,International City,28.47,-4.76,opposite
+Sobha Hartland,Dubai South Residential District,28.47,0.72,same
+Sobha Hartland,DAMAC Hills,29.565,-0.36,opposite
+Downtown Dubai,Dubai Hills Estate,2.92,1.59,same
+Downtown Dubai,Meydan One,3.285,0.38,same
+Downtown Dubai,Dubai Creek Harbour,4.015,0.12,same
+Downtown Dubai,Al Furjan,5.475,-5.34,opposite
+Downtown Dubai,Arjan,6.57,-3.44,opposite
+Downtown Dubai,Dubai Marina,8.03,-3.17,opposite
+Downtown Dubai,Dubai Studio City,9.49,-1.35,opposite
+Downtown Dubai,Jumeirah Lakes Towers,10.22,-3.03,opposite
+Downtown Dubai,Business Bay,12.775,0.0,tie
+Downtown Dubai,Dubai Healthcare City 2,13.505,-1.76,opposite
+Downtown Dubai,Jumeirah Village Circle,14.235,-2.73,opposite
+Downtown Dubai,Town Square,14.235,-3.46,opposite
+Downtown Dubai,Dubai Silicon Oasis,15.33,-5.66,opposite
+Downtown Dubai,Jumeirah Village Triangle,15.33,-0.9,opposite
+Downtown Dubai,Majan,17.155,-4.44,opposite
+Downtown Dubai,International City 3,20.075,-5.75,opposite
+Downtown Dubai,Dubai Sports City,21.17,-3.79,opposite
+Downtown Dubai,Liwan,21.535,-6.51,opposite
+Downtown Dubai,Dubailand Residence Complex,23.725,-5.56,opposite
+Downtown Dubai,Production City,24.09,-3.25,opposite
+Downtown Dubai,Palm Jumeirah,27.01,3.39,same
+Downtown Dubai,International City,27.375,-7.23,opposite
+Downtown Dubai,Dubai South Residential District,27.375,-1.75,opposite
+Downtown Dubai,DAMAC Hills,28.47,-2.83,opposite
+Dubai Hills Estate,Meydan One,0.365,-1.21,opposite
+Dubai Hills Estate,Dubai Creek Harbour,1.095,-1.47,opposite
+Dubai Hills Estate,Al Furjan,2.555,-6.93,opposite
+Dubai Hills Estate,Arjan,3.65,-5.03,opposite
+Dubai Hills Estate,Dubai Marina,5.11,-4.76,opposite
+Dubai Hills Estate,Dubai Studio City,6.57,-2.94,opposite
+Dubai Hills Estate,Jumeirah Lakes Towers,7.3,-4.62,opposite
+Dubai Hills Estate,Business Bay,9.855,-1.59,opposite
+Dubai Hills Estate,Dubai Healthcare City 2,10.585,-3.35,opposite
+Dubai Hills Estate,Jumeirah Village Circle,11.315,-4.32,opposite
+Dubai Hills Estate,Town Square,11.315,-5.05,opposite
+Dubai Hills Estate,Dubai Silicon Oasis,12.41,-7.25,opposite
+Dubai Hills Estate,Jumeirah Village Triangle,12.41,-2.49,opposite
+Dubai Hills Estate,Majan,14.235,-6.03,opposite
+Dubai Hills Estate,International City 3,17.155,-7.34,opposite
+Dubai Hills Estate,Dubai Sports City,18.25,-5.38,opposite
+Dubai Hills Estate,Liwan,18.615,-8.1,opposite
+Dubai Hills Estate,Dubailand Residence Complex,20.805,-7.15,opposite
+Dubai Hills Estate,Production City,21.17,-4.84,opposite
+Dubai Hills Estate,Palm Jumeirah,24.09,1.8,same
+Dubai Hills Estate,International City,24.455,-8.82,opposite
+Dubai Hills Estate,Dubai South Residential District,24.455,-3.34,opposite
+Dubai Hills Estate,DAMAC Hills,25.55,-4.42,opposite
+Meydan One,Dubai Creek Harbour,0.73,-0.26,opposite
+Meydan One,Al Furjan,2.19,-5.72,opposite
+Meydan One,Arjan,3.285,-3.82,opposite
+Meydan One,Dubai Marina,4.745,-3.55,opposite
+Meydan One,Dubai Studio City,6.205,-1.73,opposite
+Meydan One,Jumeirah Lakes Towers,6.935,-3.41,opposite
+Meydan One,Business Bay,9.49,-0.38,opposite
+Meydan One,Dubai Healthcare City 2,10.22,-2.14,opposite
+Meydan One,Jumeirah Village Circle,10.95,-3.11,opposite
+Meydan One,Town Square,10.95,-3.84,opposite
+Meydan One,Dubai Silicon Oasis,12.045,-6.04,opposite
+Meydan One,Jumeirah Village Triangle,12.045,-1.28,opposite
+Meydan One,Majan,13.87,-4.82,opposite
+Meydan One,International City 3,16.79,-6.13,opposite
+Meydan One,Dubai Sports City,17.885,-4.17,opposite
+Meydan One,Liwan,18.25,-6.89,opposite
+Meydan One,Dubailand Residence Complex,20.44,-5.94,opposite
+Meydan One,Production City,20.805,-3.63,opposite
+Meydan One,Palm Jumeirah,23.725,3.01,same
+Meydan One,International City,24.09,-7.61,opposite
+Meydan One,Dubai South Residential District,24.09,-2.13,opposite
+Meydan One,DAMAC Hills,25.185,-3.21,opposite
+Dubai Creek Harbour,Al Furjan,1.46,-5.46,opposite
+Dubai Creek Harbour,Arjan,2.555,-3.56,opposite
+Dubai Creek Harbour,Dubai Marina,4.015,-3.29,opposite
+Dubai Creek Harbour,Dubai Studio City,5.475,-1.47,opposite
+Dubai Creek Harbour,Jumeirah Lakes Towers,6.205,-3.15,opposite
+Dubai Creek Harbour,Business Bay,8.76,-0.12,opposite
+Dubai Creek Harbour,Dubai Healthcare City 2,9.49,-1.88,opposite
+Dubai Creek Harbour,Jumeirah Village Circle,10.22,-2.85,opposite
+Dubai Creek Harbour,Town Square,10.22,-3.58,opposite
+Dubai Creek Harbour,Dubai Silicon Oasis,11.315,-5.78,opposite
+Dubai Creek Harbour,Jumeirah Village Triangle,11.315,-1.02,opposite
+Dubai Creek Harbour,Majan,13.14,-4.56,opposite
+Dubai Creek Harbour,International City 3,16.06,-5.87,opposite
+Dubai Creek Harbour,Dubai Sports City,17.155,-3.91,opposite
+Dubai Creek Harbour,Liwan,17.52,-6.63,opposite
+Dubai Creek Harbour,Dubailand Residence Complex,19.71,-5.68,opposite
+Dubai Creek Harbour,Production City,20.075,-3.37,opposite
+Dubai Creek Harbour,Palm Jumeirah,22.995,3.27,same
+Dubai Creek Harbour,International City,23.36,-7.35,opposite
+Dubai Creek Harbour,Dubai South Residential District,23.36,-1.87,opposite
+Dubai Creek Harbour,DAMAC Hills,24.455,-2.95,opposite
+Al Furjan,Arjan,1.095,1.9,same
+Al Furjan,Dubai Marina,2.555,2.17,same
+Al Furjan,Dubai Studio City,4.015,3.99,same
+Al Furjan,Jumeirah Lakes Towers,4.745,2.31,same
+Al Furjan,Business Bay,7.3,5.34,same
+Al Furjan,Dubai Healthcare City 2,8.03,3.58,same
+Al Furjan,Jumeirah Village Circle,8.76,2.61,same
+Al Furjan,Town Square,8.76,1.88,same
+Al Furjan,Dubai Silicon Oasis,9.855,-0.32,opposite
+Al Furjan,Jumeirah Village Triangle,9.855,4.44,same
+Al Furjan,Majan,11.68,0.9,same
+Al Furjan,International City 3,14.6,-0.41,opposite
+Al Furjan,Dubai Sports City,15.695,1.55,same
+Al Furjan,Liwan,16.06,-1.17,opposite
+Al Furjan,Dubailand Residence Complex,18.25,-0.22,opposite
+Al Furjan,Production City,18.615,2.09,same
+Al Furjan,Palm Jumeirah,21.535,8.73,same
+Al Furjan,International City,21.9,-1.89,opposite
+Al Furjan,Dubai South Residential District,21.9,3.59,same
+Al Furjan,DAMAC Hills,22.995,2.51,same
+Arjan,Dubai Marina,1.46,0.27,same
+Arjan,Dubai Studio City,2.92,2.09,same
+Arjan,Jumeirah Lakes Towers,3.65,0.41,same
+Arjan,Business Bay,6.205,3.44,same
+Arjan,Dubai Healthcare City 2,6.935,1.68,same
+Arjan,Jumeirah Village Circle,7.665,0.71,same
+Arjan,Town Square,7.665,-0.02,opposite
+Arjan,Dubai Silicon Oasis,8.76,-2.22,opposite
+Arjan,Jumeirah Village Triangle,8.76,2.54,same
+Arjan,Majan,10.585,-1.0,opposite
+Arjan,International City 3,13.505,-2.31,opposite
+Arjan,Dubai Sports City,14.6,-0.35,opposite
+Arjan,Liwan,14.965,-3.07,opposite
+Arjan,Dubailand Residence Complex,17.155,-2.12,opposite
+Arjan,Production City,17.52,0.19,same
+Arjan,Palm Jumeirah,20.44,6.83,same
+Arjan,International City,20.805,-3.79,opposite
+Arjan,Dubai South Residential District,20.805,1.69,same
+Arjan,DAMAC Hills,21.9,0.61,same
+Dubai Marina,Dubai Studio City,1.46,1.82,same
+Dubai Marina,Jumeirah Lakes Towers,2.19,0.14,same
+Dubai Marina,Business Bay,4.745,3.17,same
+Dubai Marina,Dubai Healthcare City 2,5.475,1.41,same
+Dubai Marina,Jumeirah Village Circle,6.205,0.44,same
+Dubai Marina,Town Square,6.205,-0.29,opposite
+Dubai Marina,Dubai Silicon Oasis,7.3,-2.49,opposite
+Dubai Marina,Jumeirah Village Triangle,7.3,2.27,same
+Dubai Marina,Majan,9.125,-1.27,opposite
+Dubai Marina,International City 3,12.045,-2.58,opposite
+Dubai Marina,Dubai Sports City,13.14,-0.62,opposite
+Dubai Marina,Liwan,13.505,-3.34,opposite
+Dubai Marina,Dubailand Residence Complex,15.695,-2.39,opposite
+Dubai Marina,Production City,16.06,-0.08,opposite
+Dubai Marina,Palm Jumeirah,18.98,6.56,same
+Dubai Marina,International City,19.345,-4.06,opposite
+Dubai Marina,Dubai South Residential District,19.345,1.42,same
+Dubai Marina,DAMAC Hills,20.44,0.34,same
+Dubai Studio City,Jumeirah Lakes Towers,0.73,-1.68,opposite
+Dubai Studio City,Business Bay,3.285,1.35,same
+Dubai Studio City,Dubai Healthcare City 2,4.015,-0.41,opposite
+Dubai Studio City,Jumeirah Village Circle,4.745,-1.38,opposite
+Dubai Studio City,Town Square,4.745,-2.11,opposite
+Dubai Studio City,Dubai Silicon Oasis,5.84,-4.31,opposite
+Dubai Studio City,Jumeirah Village Triangle,5.84,0.45,same
+Dubai Studio City,Majan,7.665,-3.09,opposite
+Dubai Studio City,International City 3,10.585,-4.4,opposite
+Dubai Studio City,Dubai Sports City,11.68,-2.44,opposite
+Dubai Studio City,Liwan,12.045,-5.16,opposite
+Dubai Studio City,Dubailand Residence Complex,14.235,-4.21,opposite
+Dubai Studio City,Production City,14.6,-1.9,opposite
+Dubai Studio City,Palm Jumeirah,17.52,4.74,same
+Dubai Studio City,International City,17.885,-5.88,opposite
+Dubai Studio City,Dubai South Residential District,17.885,-0.4,opposite
+Dubai Studio City,DAMAC Hills,18.98,-1.48,opposite
+Jumeirah Lakes Towers,Business Bay,2.555,3.03,same
+Jumeirah Lakes Towers,Dubai Healthcare City 2,3.285,1.27,same
+Jumeirah Lakes Towers,Jumeirah Village Circle,4.015,0.3,same
+Jumeirah Lakes Towers,Town Square,4.015,-0.43,opposite
+Jumeirah Lakes Towers,Dubai Silicon Oasis,5.11,-2.63,opposite
+Jumeirah Lakes Towers,Jumeirah Village Triangle,5.11,2.13,same
+Jumeirah Lakes Towers,Majan,6.935,-1.41,opposite
+Jumeirah Lakes Towers,International City 3,9.855,-2.72,opposite
+Jumeirah Lakes Towers,Dubai Sports City,10.95,-0.76,opposite
+Jumeirah Lakes Towers,Liwan,11.315,-3.48,opposite
+Jumeirah Lakes Towers,Dubailand Residence Complex,13.505,-2.53,opposite
+Jumeirah Lakes Towers,Production City,13.87,-0.22,opposite
+Jumeirah Lakes Towers,Palm Jumeirah,16.79,6.42,same
+Jumeirah Lakes Towers,International City,17.155,-4.2,opposite
+Jumeirah Lakes Towers,Dubai South Residential District,17.155,1.28,same
+Jumeirah Lakes Towers,DAMAC Hills,18.25,0.2,same
+Business Bay,Dubai Healthcare City 2,0.73,-1.76,opposite
+Business Bay,Jumeirah Village Circle,1.46,-2.73,opposite
+Business Bay,Town Square,1.46,-3.46,opposite
+Business Bay,Dubai Silicon Oasis,2.555,-5.66,opposite
+Business Bay,Jumeirah Village Triangle,2.555,-0.9,opposite
+Business Bay,Majan,4.38,-4.44,opposite
+Business Bay,International City 3,7.3,-5.75,opposite
+Business Bay,Dubai Sports City,8.395,-3.79,opposite
+Business Bay,Liwan,8.76,-6.51,opposite
+Business Bay,Dubailand Residence Complex,10.95,-5.56,opposite
+Business Bay,Production City,11.315,-3.25,opposite
+Business Bay,Palm Jumeirah,14.235,3.39,same
+Business Bay,International City,14.6,-7.23,opposite
+Business Bay,Dubai South Residential District,14.6,-1.75,opposite
+Business Bay,DAMAC Hills,15.695,-2.83,opposite
+Dubai Healthcare City 2,Jumeirah Village Circle,0.73,-0.97,opposite
+Dubai Healthcare City 2,Town Square,0.73,-1.7,opposite
+Dubai Healthcare City 2,Dubai Silicon Oasis,1.825,-3.9,opposite
+Dubai Healthcare City 2,Jumeirah Village Triangle,1.825,0.86,same
+Dubai Healthcare City 2,Majan,3.65,-2.68,opposite
+Dubai Healthcare City 2,International City 3,6.57,-3.99,opposite
+Dubai Healthcare City 2,Dubai Sports City,7.665,-2.03,opposite
+Dubai Healthcare City 2,Liwan,8.03,-4.75,opposite
+Dubai Healthcare City 2,Dubailand Residence Complex,10.22,-3.8,opposite
+Dubai Healthcare City 2,Production City,10.585,-1.49,opposite
+Dubai Healthcare City 2,Palm Jumeirah,13.505,5.15,same
+Dubai Healthcare City 2,International City,13.87,-5.47,opposite
+Dubai Healthcare City 2,Dubai South Residential District,13.87,0.01,same
+Dubai Healthcare City 2,DAMAC Hills,14.965,-1.07,opposite
+Jumeirah Village Circle,Town Square,0.0,-0.73,tie
+Jumeirah Village Circle,Dubai Silicon Oasis,1.095,-2.93,opposite
+Jumeirah Village Circle,Jumeirah Village Triangle,1.095,1.83,same
+Jumeirah Village Circle,Majan,2.92,-1.71,opposite
+Jumeirah Village Circle,International City 3,5.84,-3.02,opposite
+Jumeirah Village Circle,Dubai Sports City,6.935,-1.06,opposite
+Jumeirah Village Circle,Liwan,7.3,-3.78,opposite
+Jumeirah Village Circle,Dubailand Residence Complex,9.49,-2.83,opposite
+Jumeirah Village Circle,Production City,9.855,-0.52,opposite
+Jumeirah Village Circle,Palm Jumeirah,12.775,6.12,same
+Jumeirah Village Circle,International City,13.14,-4.5,opposite
+Jumeirah Village Circle,Dubai South Residential District,13.14,0.98,same
+Jumeirah Village Circle,DAMAC Hills,14.235,-0.1,opposite
+Town Square,Dubai Silicon Oasis,1.095,-2.2,opposite
+Town Square,Jumeirah Village Triangle,1.095,2.56,same
+Town Square,Majan,2.92,-0.98,opposite
+Town Square,International City 3,5.84,-2.29,opposite
+Town Square,Dubai Sports City,6.935,-0.33,opposite
+Town Square,Liwan,7.3,-3.05,opposite
+Town Square,Dubailand Residence Complex,9.49,-2.1,opposite
+Town Square,Production City,9.855,0.21,same
+Town Square,Palm Jumeirah,12.775,6.85,same
+Town Square,International City,13.14,-3.77,opposite
+Town Square,Dubai South Residential District,13.14,1.71,same
+Town Square,DAMAC Hills,14.235,0.63,same
+Dubai Silicon Oasis,Jumeirah Village Triangle,0.0,4.76,tie
+Dubai Silicon Oasis,Majan,1.825,1.22,same
+Dubai Silicon Oasis,International City 3,4.745,-0.09,opposite
+Dubai Silicon Oasis,Dubai Sports City,5.84,1.87,same
+Dubai Silicon Oasis,Liwan,6.205,-0.85,opposite
+Dubai Silicon Oasis,Dubailand Residence Complex,8.395,0.1,same
+Dubai Silicon Oasis,Production City,8.76,2.41,same
+Dubai Silicon Oasis,Palm Jumeirah,11.68,9.05,same
+Dubai Silicon Oasis,International City,12.045,-1.57,opposite
+Dubai Silicon Oasis,Dubai South Residential District,12.045,3.91,same
+Dubai Silicon Oasis,DAMAC Hills,13.14,2.83,same
+Jumeirah Village Triangle,Majan,1.825,-3.54,opposite
+Jumeirah Village Triangle,International City 3,4.745,-4.85,opposite
+Jumeirah Village Triangle,Dubai Sports City,5.84,-2.89,opposite
+Jumeirah Village Triangle,Liwan,6.205,-5.61,opposite
+Jumeirah Village Triangle,Dubailand Residence Complex,8.395,-4.66,opposite
+Jumeirah Village Triangle,Production City,8.76,-2.35,opposite
+Jumeirah Village Triangle,Palm Jumeirah,11.68,4.29,same
+Jumeirah Village Triangle,International City,12.045,-6.33,opposite
+Jumeirah Village Triangle,Dubai South Residential District,12.045,-0.85,opposite
+Jumeirah Village Triangle,DAMAC Hills,13.14,-1.93,opposite
+Majan,International City 3,2.92,-1.31,opposite
+Majan,Dubai Sports City,4.015,0.65,same
+Majan,Liwan,4.38,-2.07,opposite
+Majan,Dubailand Residence Complex,6.57,-1.12,opposite
+Majan,Production City,6.935,1.19,same
+Majan,Palm Jumeirah,9.855,7.83,same
+Majan,International City,10.22,-2.79,opposite
+Majan,Dubai South Residential District,10.22,2.69,same
+Majan,DAMAC Hills,11.315,1.61,same
+International City 3,Dubai Sports City,1.095,1.96,same
+International City 3,Liwan,1.46,-0.76,opposite
+International City 3,Dubailand Residence Complex,3.65,0.19,same
+International City 3,Production City,4.015,2.5,same
+International City 3,Palm Jumeirah,6.935,9.14,same
+International City 3,International City,7.3,-1.48,opposite
+International City 3,Dubai South Residential District,7.3,4.0,same
+International City 3,DAMAC Hills,8.395,2.92,same
+Dubai Sports City,Liwan,0.365,-2.72,opposite
+Dubai Sports City,Dubailand Residence Complex,2.555,-1.77,opposite
+Dubai Sports City,Production City,2.92,0.54,same
+Dubai Sports City,Palm Jumeirah,5.84,7.18,same
+Dubai Sports City,International City,6.205,-3.44,opposite
+Dubai Sports City,Dubai South Residential District,6.205,2.04,same
+Dubai Sports City,DAMAC Hills,7.3,0.96,same
+Liwan,Dubailand Residence Complex,2.19,0.95,same
+Liwan,Production City,2.555,3.26,same
+Liwan,Palm Jumeirah,5.475,9.9,same
+Liwan,International City,5.84,-0.72,opposite
+Liwan,Dubai South Residential District,5.84,4.76,same
+Liwan,DAMAC Hills,6.935,3.68,same
+Dubailand Residence Complex,Production City,0.365,2.31,same
+Dubailand Residence Complex,Palm Jumeirah,3.285,8.95,same
+Dubailand Residence Complex,International City,3.65,-1.67,opposite
+Dubailand Residence Complex,Dubai South Residential District,3.65,3.81,same
+Dubailand Residence Complex,DAMAC Hills,4.745,2.73,same
+Production City,Palm Jumeirah,2.92,6.64,same
+Production City,International City,3.285,-3.98,opposite
+Production City,Dubai South Residential District,3.285,1.5,same
+Production City,DAMAC Hills,4.38,0.42,same
+Palm Jumeirah,International City,0.365,-10.62,opposite
+Palm Jumeirah,Dubai South Residential District,0.365,-5.14,opposite
+Palm Jumeirah,DAMAC Hills,1.46,-6.22,opposite
+International City,Dubai South Residential District,0.0,5.48,tie
+International City,DAMAC Hills,1.095,4.4,same
+Dubai South Residential District,DAMAC Hills,1.095,-1.08,opposite

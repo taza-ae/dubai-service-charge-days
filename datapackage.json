@@ -1,8 +1,8 @@
 {
   "name": "dubai-service-charge-days",
-  "title": "Dubai service charges in days of rent",
-  "description": "Across 26 Dubai areas, annual service charges represented roughly 48 to 78 days of gross rent. Six areas reached at least one fifth of a year’s rent.",
-  "version": "1.0.0",
+  "title": "Why a cheaper service charge can take more rent",
+  "description": "In 211 of 321 untied comparisons, the lower median charge per square foot went with a larger share of rent.",
+  "version": "1.1.0",
   "homepage": "https://github.com/taza-ae/dubai-service-charge-days",
   "keywords": [
     "Dubai",

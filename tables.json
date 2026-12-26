@@ -1,0 +1,72 @@
+[
+  {
+    "name": "areas",
+    "path": "analysis/areas.csv",
+    "rows": 26,
+    "columns": [
+      "area",
+      "buildings",
+      "contracts",
+      "median_charge_aed_sqft",
+      "weighted_rent_aed_sqft",
+      "rent_share_pct",
+      "annual_days",
+      "winter_days",
+      "autumn_days",
+      "change_days"
+    ],
+    "sha256": "6929f2b1aecfc8b579de9569f2e49ec3e716039085aa3cdc6cedfb7bdfc188d3",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-service-charge-days/main/analysis/areas.csv"
+  },
+  {
+    "name": "city",
+    "path": "analysis/city.csv",
+    "rows": 5,
+    "columns": [
+      "scope",
+      "buildings",
+      "contracts",
+      "sales",
+      "pairs",
+      "winter_days",
+      "annual_days",
+      "autumn_days"
+    ],
+    "sha256": "6602c7f3dea155abeadec69fbfe91f90470385ee8f947cc7f9244428bed0383c",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-service-charge-days/main/analysis/city.csv"
+  },
+  {
+    "name": "pairs",
+    "path": "analysis/pairs.csv",
+    "rows": 325,
+    "columns": [
+      "fewer_days_or_tied",
+      "more_days_or_tied",
+      "days_apart",
+      "second_minus_first_charge_aed_sqft",
+      "comparison"
+    ],
+    "sha256": "95306ea16c439250c5e68a1552ce4590b9419c9c09c63f7a4384f25e931b3d95",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-service-charge-days/main/analysis/pairs.csv"
+  },
+  {
+    "name": "thresholds",
+    "path": "analysis/thresholds.csv",
+    "rows": 5,
+    "columns": [
+      "min_buildings",
+      "areas",
+      "pairs",
+      "ties",
+      "comparable",
+      "opposite",
+      "opposite_pct",
+      "at_least_20_pct",
+      "min_days",
+      "max_days",
+      "median_change_days"
+    ],
+    "sha256": "62786cdc922ef5fb4c28d2cd470c5417d324cf40ee16668e294853992b8d6b91",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-service-charge-days/main/analysis/thresholds.csv"
+  }
+]
