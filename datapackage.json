@@ -1,0 +1,120 @@
+{
+  "name": "dubai-service-charge-days",
+  "title": "Dubai service charges in days of rent",
+  "description": "Across 26 Dubai areas, annual service charges represented roughly 48 to 78 days of gross rent. Six areas reached at least one fifth of a year’s rent.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/taza-ae/dubai-service-charge-days",
+  "keywords": [
+    "Dubai",
+    "service charges",
+    "rental yield",
+    "housing"
+  ],
+  "contributors": [
+    {
+      "title": "Taza",
+      "path": "https://taza.ae/",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "dubai-net-rental-yields",
+      "path": "https://raw.githubusercontent.com/taza-ae/dubai-net-rental-yields/ab17370480c0d32442c59d27bf37bdb4df4a0802/data/areas.csv"
+    }
+  ],
+  "resources": [
+    {
+      "name": "dubai-service-charge-days",
+      "path": "data.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "licenses": [
+        {
+          "title": "CC BY 4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "hash": "sha256:3571577a3fe1d371bfe342db6a5220d1bf2fff098283010221ec765266ee3d73",
+      "schema": {
+        "fields": [
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Taza market area",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "buildings",
+            "type": "integer",
+            "description": "Sample buildings",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "contracts",
+            "type": "integer",
+            "description": "Rental contracts",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "rent_share_pct",
+            "type": "number",
+            "description": "Weighted annual service charge as % of rent",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "rent_days",
+            "type": "number",
+            "description": "Equivalent rent days on a 365-day year",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "remaining_days",
+            "type": "number",
+            "description": "Days after service charge only",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "per_100k_aed",
+            "type": "integer",
+            "description": "AED charge per AED 100,000 annual rent",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "gross_yield_pct",
+            "type": "number",
+            "description": "Gross yield, %",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "after_charge_yield_pct",
+            "type": "number",
+            "description": "Yield after service charge only, %",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

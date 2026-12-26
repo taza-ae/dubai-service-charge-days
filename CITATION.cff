@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this release and credit the original data providers listed in NOTICE.md."
+type: software
+title: "Dubai service charges in days of rent"
+abstract: "Across 26 Dubai areas, annual service charges represented roughly 48 to 78 days of gross rent. Six areas reached at least one fifth of a year’s rent. Only the recorded service charge is deducted. Vacancy, maintenance inside the unit, management and financing remain outside this comparison. Building coverage varies. Days express a cost ratio, independent of the payment calendar. Reproducible tables and a standalone chart by Taza. The MIT licence covers code. See NOTICE.md for the separate terms for data and artwork."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/dubai-service-charge-days"
+url: "https://github.com/taza-ae/dubai-service-charge-days"
+license: MIT
+keywords: ["Dubai", "service charges", "rental yield", "housing"]
