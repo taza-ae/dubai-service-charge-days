@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-service-charge-days&utm_content=cover"><img src="cover.jpg" alt="In 211 of 321 untied comparisons, the lower median charge per square foot went with a larger share of rent." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-service-charge-days/?utm_source=github&utm_medium=referral&utm_campaign=dubai-service-charge-days&utm_content=cover"><img src="cover.jpg" alt="In 211 of 321 untied comparisons, the lower median charge per square foot went with a larger share of rent." width="100%"></a></p>
 
 # Why a cheaper service charge can take more rent
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669068.svg)](https://doi.org/10.5281/zenodo.25669068) &nbsp; **Dec 2025 – Nov 2026** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669068.svg)](https://doi.org/10.5281/zenodo.25669068) &nbsp; **Dec 2025 – Nov 2026** · [Read the study on Taza](https://taza.ae/research/studies/dubai-service-charge-days/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-service-charge-days/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-service-charge-days) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
