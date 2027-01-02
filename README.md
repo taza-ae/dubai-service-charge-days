@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669068.svg)](https://doi.org/10.5281/zenodo.25669068) &nbsp; **Dec 2025 – Nov 2026** · [Read the study on Taza](https://taza.ae/research/studies/dubai-service-charge-days/) · [Research library](https://taza.ae/research/studies/)
 
-**[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-service-charge-days/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-service-charge-days) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Try the interactive comparison](https://taza.ae/research/desk/dubai-service-charge-days/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-service-charge-days) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 **Downtown Dubai and Business Bay had the same median service charge, AED 19.45 per square foot a year. In Downtown the charge absorbed about 49 days of gross rent. In Business Bay it took 62.**
 
@@ -149,12 +149,13 @@ Taza’s published analysis and artwork use [CC BY 4.0](https://creativecommons.
 
 Suggested source line
 
-> [Taza](https://taza.ae/), [Why a cheaper service charge can take more rent](https://doi.org/10.5281/zenodo.25669068), Dec 2025 – Nov 2026. Data from Dubai Land Department · Taza matched rental yield aggregates.
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-service-charge-days/), [Why a cheaper service charge can take more rent](https://doi.org/10.5281/zenodo.25669068), Dec 2025 – Nov 2026. Data from Dubai Land Department · Taza matched rental yield aggregates.
 
 To embed the graphic with a source link, paste this into your page or host [the HTML file](embed.html).
 
 ```html
-<iframe src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-service-charge-days/embed.html" title="Dubai service charges in days of rent" width="100%" height="680" style="border:0" loading="lazy"></iframe>
+<iframe src="https://taza.ae/research/desk/dubai-service-charge-days/embed.html" title="Dubai service charges in days of rent" width="100%" height="680" style="border:0" loading="lazy" referrerpolicy="no-referrer"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/dubai-service-charge-days/">Taza Research (taza.ae)</a> · Why a cheaper service charge can take more rent<br>Data from Dubai Land Department · Taza matched rental yield aggregates.</p>
 ```
 
 ## For data users
@@ -168,7 +169,8 @@ from urllib.request import urlopen
 study = json.load(urlopen("https://raw.githubusercontent.com/taza-ae/dubai-service-charge-days/main/story.json"))
 rows = json.load(urlopen(study["json"]))
 assert len(rows) == study["rows"]
-print(study["credit"], study["limitations"], rows[0])
+print(study["credit"], "https://taza.ae/research/studies/dubai-service-charge-days/")
+print(study["limitations"], rows[0])
 ```
 
 ## About Taza
